@@ -27,7 +27,7 @@
 
 ## 활동 분야
 
-<img src="https://img.shields.io/badge/Computer%20Vision-1089FE?style=for-the-badge" alt="Computer Vision" /> <img src="https://img.shields.io/badge/NLP-1089FE?style=for-the-badge" alt="Natural Language Processing" /> <img src="https://img.shields.io/badge/Data%20Analysis-1089FE?style=for-the-badge" alt="Data Analysis" />
+<img src="https://img.shields.io/badge/Computer%20Vision-1089FE?style=for-the-badge" alt="Computer Vision" /> <img src="https://img.shields.io/badge/Natural%20Language%20Processing-1089FE?style=for-the-badge" alt="Natural Language Processing" /> <img src="https://img.shields.io/badge/Data%20Analysis-1089FE?style=for-the-badge" alt="Data Analysis" />
 
 세 분야를 중심으로 운영하며, 부원들의 관심 분야와 의견을 반영해 확장하거나 조정합니다.
 
